@@ -1,3 +1,5 @@
+<img alt="Never Gonna Give You Up Never Gonna Let You Down Never Gonna Run Around and Hurt You" src="https://github.com/CelloSerenity/CelloSerenity/blob/master/gif.gif?raw=true" width="100%">
+
 - 👋 Hi, I’m @CelloSerenity
 - 👀 I’m interested in ... AppleOS sideloading/tinkering, emulation, "repurposing"(hacking) tech, writing documentation
 - 🌱 I’m currently learning ... whatever I'm interested in at the moment
