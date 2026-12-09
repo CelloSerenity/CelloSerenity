@@ -15,7 +15,7 @@ Visuals (because why not):
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CelloSerenity&theme=github_dark&name=CelloSerenity" />
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CelloSerenity&theme=github" width="66%" />
+    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CelloSerenity&theme=github&name=CelloSerenity" width="66%" />
   </picture>
   
 <picture>
